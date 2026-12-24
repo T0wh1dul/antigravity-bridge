@@ -1,0 +1,13 @@
+{
+  "name": "antigravity-bridge",
+  "version": "0.8.0",
+  "description": "Lets Claude Code hand long videos, web research and pages to Antigravity and Gemini, and read back only a short report.",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "test": "node --test tests/bridge.test.mjs",
+    "check": "node short-test.mjs --free",
+    "check:full": "node short-test.mjs --full"
+  }
+}

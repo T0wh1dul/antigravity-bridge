@@ -1,0 +1,6 @@
+{
+  "blockedWords": ["my-employer", "secret-project"],
+  "allowedWords": [],
+  "blockedInPageText": ["my-employer"],
+  "blockedSites": ["linkedin.com"]
+}

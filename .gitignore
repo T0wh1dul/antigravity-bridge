@@ -1,0 +1,16 @@
+# Private or personal: never commit these
+config.json
+keys/
+reports/
+inbox/
+workspace/
+state/
+log.csv
+
+# Made by the tests
+tests/media/
+tests/last-results.json
+TEST-REPORT.html
+/TEST-RESULTS.md
+__pycache__/
+node_modules/

@@ -1,0 +1,12 @@
+{
+  "agentMode": "",
+  "toolPermission": "request-review",
+  "enableTerminalSandbox": true,
+  "allowNonWorkspaceAccess": false,
+  "sharedServer": "off",
+  "disableSlashCommands": true,
+  "permissions": {
+    "allow": [],
+    "deny": ["command(*)", "mcp(*)", "read_url(*)", "execute_url(*)", "download_url(*)", "write_file(*)"]
+  }
+}
